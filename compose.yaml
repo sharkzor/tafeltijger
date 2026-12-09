@@ -1,0 +1,8 @@
+services:
+  tafeltijger:
+    build: .
+    image: tafeltijger:latest
+    container_name: tafeltijger
+    ports:
+      - "8126:80"
+    restart: unless-stopped

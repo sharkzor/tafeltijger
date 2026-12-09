@@ -1,0 +1,13 @@
+{
+  "name": "tafeltijger",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tafel Tijger: statische oefen-app voor de tafels van 1 tot en met 10",
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "jsdom": "^26.0.0"
+  }
+}

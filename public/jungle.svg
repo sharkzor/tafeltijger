@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <path id="leaf" d="M0 0Q-25-40 0-84Q24-40 0 0Z"/>
+    <g id="reed"><path d="M0 0Q8-65-9-120" fill="none" stroke="currentColor" stroke-width="4"/><use href="#leaf" transform="translate(2 -18) rotate(-52) scale(.8)"/><use href="#leaf" transform="translate(3 -42) rotate(45) scale(.72)"/><use href="#leaf" transform="translate(-2 -72) rotate(-43) scale(.55)"/><use href="#leaf" transform="translate(-6 -95) rotate(20) scale(.45)"/></g>
+  </defs>
+  <path fill="#f3dcab" d="M0 0h480v300H0z"/>
+  <circle cx="266" cy="111" r="77" fill="#ffecc3"/>
+  <path d="M0 158Q81 96 166 145T334 126T480 130V300H0Z" fill="#c2c993"/>
+  <path d="M0 159Q84 180 170 166T334 148T480 154V300H0Z" fill="#92af86"/>
+  <path d="M0 211Q120 139 252 201T480 167V300H0Z" fill="#628b74"/>
+  <path d="M0 228Q105 180 208 222T480 196V300H0Z" fill="#3e6959"/>
+  <g fill="#4a7561" color="#4a7561"><use href="#reed" transform="translate(52 256) rotate(-12)"/><use href="#reed" transform="translate(445 247) rotate(10) scale(1.25)"/></g>
+  <path d="M0 258Q69 220 157 245T332 242T480 225V300H0Z" fill="#2b5246"/>
+  <g fill="#254c41" color="#254c41"><use href="#reed" transform="translate(18 298) rotate(24) scale(.95)"/><use href="#reed" transform="translate(441 307) rotate(-32) scale(.83)"/></g>
+  <g fill="none" stroke="#516145" stroke-width="2.7" stroke-linecap="round"><path d="M95 70q8-2 12 4q2-9 10-10m208 2q6-1 9 3q2-6 7-7"/></g>
+</svg>

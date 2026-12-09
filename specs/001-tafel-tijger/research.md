@@ -1,0 +1,13 @@
+# Onderzoek: van groepjes zien naar tafels onthouden
+
+**Vraag:** wat kan een korte individuele oefenbeurt thuis bijdragen voor een kind in de middenbouw? De app is een aanvulling op uitleg op school. Een goede beantwoording zegt op zichzelf niet of het kind telde, een handige strategie gebruikte of het antwoord uit het geheugen haalde.
+
+| Bron | Bevinding | Vertaling naar Tafel Tijger |
+|---|---|---|
+| [SLO, TULE kerndoel 27, groep 3–4](https://www.slo.nl/thema/meer/tule/rekenen-wiskunde/kerndoel-27?mode=groepen-34-leerling) | Begin met situaties met gelijke groepjes of rijen. Gebruik bekende producten zoals 1×, 5× en 10×, en leid andere producten af met onder andere verdubbelen en één keer meer of minder. | Houd de grootte van de groep gelijk binnen één tafel. Laat het kind een keersom ook als plaatje zien; gebruik bij hulp een concrete tussenstap in plaats van alleen een uitkomst. Bijvoorbeeld: 6 × 4 is een rij van 4 meer dan 5 × 4. |
+| [SLO, TULE kerndoel 27, groep 5–6](https://www.slo.nl/thema/meer/tule/rekenen-wiskunde/kerndoel-27?mode=groepen-56-leerling) | Herhaal tafelproducten, gebruik bekende strategieën bij moeilijkere producten en laat kinderen zien wat nog oefening vraagt. | Registreer per som, niet alleen per tafel. Zes goede sommen uit de tafel van 7 zeggen weinig over juist die ene lastige 8 × 7. |
+| [Institute of Education Sciences, *Organizing Instruction and Study to Improve Student Learning*](https://ies.ed.gov/ncee/wwc/PracticeGuide/1), aanbevelingen 1, 4 en 5b | Verbind concreet en abstract, spreid oefening in de tijd en laat leerlingen antwoorden actief ophalen. Dit is algemeen leeronderzoek, geen evaluatie van deze app. | Koppel de visuele uitleg aan de notatie. Vraag daarna een open antwoord in plaats van herkenning uit vier opties. Herhaal eerder geoefende sommen op latere dagen. |
+
+**Ontwerpkeuzes, geen onderzoeksnormen.** De aanbevolen route begint bij de tafels van 2, 5 en 10. Dit is iets anders dan de *steunsommen binnen elke tafel* uit de eerste bron. Elke tafel blijft beschikbaar om bij school aan te sluiten. De rondelengte, herhaalintervallen en drempel voor de voortgangsindicator zijn productkeuzes, geen bewezen optimale doseringen. Een hint is nuttig leren, maar geen bewijs van zelfstandig ophalen. We meten geen reactietijd: wie rustig rekent of langzaam typt, wordt niet gestraft.
+
+**Thuis beoordelen:** laat het kind bij een lastige som vertellen wat de rijen voorstellen. Probeer dezelfde som op een latere dag eerst zonder plaatje. Als het kind een strategie kan uitleggen maar nog lang rekent, ondersteunt dat verder oefenen; het is geen mislukte beurt.
